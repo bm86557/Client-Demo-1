@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ink: #121E2B;
+    --ink-dark: #0D1620;
+    --teal: #1F6F5C;
+    --teal-dark: #17564A;
+    --teal-light: #EEF6F3;
+    --teal-border: #C8E3DA;
+    --brass: #C59A3F;
+    --brass-dark: #A67C29;
+    --brass-light: #FBF6EC;
+    --brass-border: #EBDCB9;
+    --rust: #B54B32;
+    --rust-dark: #963A23;
+    --rust-light: #FCF1EE;
+    --rust-border: #F4CFC6;
+    --parchment: #FAF8F5;
+    --parchment-2: #F2EDE4;
+    --paper-line: #E5DDD0;
+    --charcoal: #24211D;
+    --cream-text: #F7F3EA;
+    --font-serif: 'Fraunces', Georgia, serif;
+    --font-sans: 'Work Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+  }
+
+  /* Mobile-First Responsive Design */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--parchment);
+    color: var(--charcoal);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Responsive Typography */
+  h1 {
+    font-family: var(--font-serif);
+    color: var(--ink);
+    letter-spacing: -0.015em;
+    font-size: clamp(1.875rem, 5vw, 3.25rem);
+  }
+
+  h2 {
+    font-family: var(--font-serif);
+    color: var(--ink);
+    letter-spacing: -0.015em;
+    font-size: clamp(1.5rem, 4vw, 2.15rem);
+  }
+
+  h3, h4, .font-serif {
+    font-family: var(--font-serif);
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brass);
+    outline-offset: 2px;
+  }
+
+  /* Improve touch targets on mobile */
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    min-height: 44px;
+  }
+
+  @media (min-width: 768px) {
+    button,
+    a,
+    input,
+    textarea,
+    select {
+      min-height: auto;
+    }
+  }
+}
+
+/* Offset smooth scrolling for sticky navbar */
+section[id] {
+  scroll-margin-top: 64px;
+}
+
+@media (min-width: 768px) {
+  section[id] {
+    scroll-margin-top: 76px;
+  }
+}
+
+/* Subtle micro interactions */
+.btn-brass {
+  background-color: #C59A3F;
+  color: #121E2B;
+  transition: all 0.15s ease;
+}
+
+.btn-brass:hover {
+  background-color: #A67C29;
+  transform: translateY(-1px);
+}
+
+.btn-brass:active {
+  transform: translateY(0);
+}
+
+/* Responsive container padding */
+@layer components {
+  .container-responsive {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-12 sm:py-16 md:py-20 lg:py-24;
+  }
+
+  /* Better image handling on mobile */
+  img {
+    @apply max-w-full h-auto;
+  }
+
+  /* Mobile-friendly form elements */
+  input,
+  textarea,
+  select {
+    @apply text-base;
+    font-size: 16px; /* Prevents auto-zoom on iOS */
+  }
+}

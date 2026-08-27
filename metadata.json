@@ -1,0 +1,6 @@
+{
+  "name": "Homeowner Relief Network",
+  "description": "Modern homeowner relief solutions for property tax deed redemption, dignified sales, and excess proceeds recovery at $0 out of pocket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
