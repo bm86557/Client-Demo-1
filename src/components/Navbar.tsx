@@ -24,13 +24,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
             id="brand-logo-link"
             className="flex items-center gap-2 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C59A3F] rounded py-1"
           >
-            <div className="w-7 h-7 sm:w-8 sm:h-8 rounded bg-[#C59A3F] text-[#121E2B] font-mono font-bold text-xs sm:text-sm flex items-center justify-center -rotate-2 group-hover:rotate-0 transition-transform shadow-sm">
-              SSC
-            </div>
-            <span className="font-serif font-semibold text-base sm:text-lg lg:text-xl text-[#F7F3EA] tracking-tight group-hover:text-white transition-colors">
-              <span className="hidden sm:inline">Stay Sell Claim</span>
-              <span className="sm:hidden">SSC</span>
-            </span>
+            <img
+              src="/LOGOLANDINGPAGE.png"
+              alt="Stay Sell Claim Logo"
+              className="h-10 sm:h-12 w-auto object-contain brightness-0 invert"
+            />
           </a>
 
           {/* Desktop Action Area */}
